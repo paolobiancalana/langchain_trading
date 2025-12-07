@@ -1,0 +1,23 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+.~lock.*
+
+# Node modules (if testing workflows locally)
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.*.local
